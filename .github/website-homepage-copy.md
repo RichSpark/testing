@@ -11,8 +11,8 @@ DRAFT
 
 As a CEO you don't have time for that.
 
-The **dirty secret** that AI hype merchants hide from you:
-It's not that AI "can make mistakes".
+The **dirty secret** that AI hype merchants hide from you:  
+It's not that AI "can make mistakes".  
 The truth is that (especially in long-running tasks) **AI _will_ make mistakes**.
 
 That's why it normally needs a lot of "babysitting". But you don't have time for that.
