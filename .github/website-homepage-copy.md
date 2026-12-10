@@ -19,7 +19,9 @@ That's why it normally needs a lot of "babysitting". But you don't have time for
 The good news is that if you want to get REAL WORK done _without babysitting_, RichOS has 4 unique sub-systems to make that happen.
 
 RichOS is the Operating System for the AI-Enabled CEO.  
-But all you need to know is that RichOS gives you Rich. An AI executive who runs a team of _specialized AI workers_ for you.  
+But all you need to know is that RichOS gives you Rich.  
+An AI executive who runs a team of _specialized AI workers_ for you.
+
 You just talk to Rich. Tell Rich what you want done and he handles the rest.
 
 Rich in RichOS is _your personal_ AI Chief of Staff and Business Operations Lead.
