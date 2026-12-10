@@ -11,25 +11,25 @@ DRAFT
 
 As a CEO you don't have time for that.
 
-The dirty secret that AI hype merchants hide from you:
+The **dirty secret** that AI hype merchants hide from you:
 It's not that AI "can make mistakes".
-The truth is that (especially in long-running tasks) AI will make mistakes.
+The truth is that (especially in long-running tasks) **AI _will_ make mistakes**.
 
 That's why it normally needs a lot of "babysitting". But you don't have time for that.
-The good news is that if you want to get REAL WORK done without babysitting, RichOS has 4 unique sub-systems to make that happen.
+The good news is that if you want to get REAL WORK done _without babysitting_, RichOS has 4 unique sub-systems to make that happen.
 
 RichOS is the Operating System for the AI-Enabled CEO.
-But all you need to know is that RichOS gives you Rich. An AI executive who runs a team of specialized AI workers for you.
+But all you need to know is that RichOS gives you Rich. An AI executive who runs a team of _specialized AI workers_ for you.
 You just talk to Rich. Tell Rich what you want done and he handles the rest.
 
-Rich in RichOS is your personal AI Chief of Staff and Business Operations Lead.
+Rich in RichOS is _your personal_ AI Chief of Staff and Business Operations Lead.
 
-The one thing that makes Rich different from any other AI:
-He doesn't need babysitting.
+The one thing that makes Rich different from any other AI:  
+**He doesn't need babysitting.**
 
-You tell him what you want. He works out what needs to happen, manages a team of specialized AI workers to get the job done, checks their work, gets problems fixed and comes back to you with the result.
+You tell him what you want. He works out what needs to happen, manages a team of _specialized AI workers_ to get the job done, checks their work, gets problems fixed and comes back to you with the result.
 
-You're only needed for CEO-level decisions
+## You're only needed for CEO-level decisions.
 
 That's it.
 
