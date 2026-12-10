@@ -15,11 +15,11 @@ The **dirty secret** that AI hype merchants hide from you:
 It's not that AI "can make mistakes".  
 The truth is that (especially in long-running tasks) **AI _will_ make mistakes**.
 
-That's why it normally needs a lot of "babysitting". But you don't have time for that.
+That's why it normally needs a lot of "babysitting". But you don't have time for that.  
 The good news is that if you want to get REAL WORK done _without babysitting_, RichOS has 4 unique sub-systems to make that happen.
 
-RichOS is the Operating System for the AI-Enabled CEO.
-But all you need to know is that RichOS gives you Rich. An AI executive who runs a team of _specialized AI workers_ for you.
+RichOS is the Operating System for the AI-Enabled CEO.  
+But all you need to know is that RichOS gives you Rich. An AI executive who runs a team of _specialized AI workers_ for you.  
 You just talk to Rich. Tell Rich what you want done and he handles the rest.
 
 Rich in RichOS is _your personal_ AI Chief of Staff and Business Operations Lead.
@@ -33,8 +33,8 @@ You tell him what you want. He works out what needs to happen, manages a team of
 
 That's it.
 
-Want to learn more about the 4 unique sub-systems that make RichOS work?
-It's here.
+Want to learn more about the 4 unique sub-systems that make RichOS work?  
+[It's here](#link-to-add).
 
 Aside from Rich and his team of specialized AI workers...
 
