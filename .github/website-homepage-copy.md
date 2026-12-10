@@ -7,7 +7,7 @@ DRAFT
 # How to avoid getting screwed and get an AI Business Lead for $0
 
 ### The hard truth about AI:  
-Give it real work and you'll have to babysit it.
+### Give it real work and you'll have to babysit it.
 
 As a CEO you don't have time for that.
 
