@@ -505,6 +505,16 @@ And the people building/maintaining RichOS are using it daily. RichDoctor automa
 
 ![RichDoctor report screen showing a 'What went wrong?' text input field alongside the default option to use the installed Claude Code for helping with getting all the relevant information for fixing a RichOS bug ASAP. The user also has the option to prepare their bug report without AI. But with the default option the user only needs to provide one or two sentences to start with. RichDoctor will then ask the right follow-up questions (with the help of the already installed Claude Code) before automatically creating a detailed bug report with all the diagnostic information for fixing the bug in the fastest way possible.](images/RichDoctor-report-screen.png)
 
+---
+
+## License
+
+RichOS-authored software is licensed under [AGPL-3.0-only](../LICENSE). See the
+[licensing overview](../docs/legal/LICENSING.md) for scope and third-party notices.
+
+The RichOS name, logo, wordmark and identified brand artwork are **not** licensed
+under the AGPL. See the [brand-assets policy](../docs/legal/BRAND-ASSETS.md).
+
 
 ---
 
