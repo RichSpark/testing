@@ -28,13 +28,13 @@ AI doesn't just make mistakes.
 
 ### AI makes mistakes ON TOP of mistakes. And then confidently tell you the job is done.
 
-The nasty part?
+And the nasty part?
 
 You might not even notice. Until it's too late.
 
 You could easily waste DAYS and even WEEKS relying on work that turns out to be **useless garbage**.
 
-And now you've got another problem.
+So, now you've got another problem.
 
 You have to go back through everything, figure out what's right, what's wrong and what needs fixing.
 
