@@ -28,7 +28,7 @@ AI doesn't just make mistakes.
 
 ### AI makes mistakes ON TOP of mistakes. And then confidently tell you the job is done.
 
-And the nasty part?
+And the worst part?
 
 You might not even notice. Until it's too late.
 
