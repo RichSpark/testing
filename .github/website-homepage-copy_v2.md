@@ -32,7 +32,7 @@ And the nasty part?
 
 You might not even notice. Until it's too late.
 
-You could easily waste DAYS and even WEEKS relying on work that turns out to be **useless garbage**.
+You could easily waste DAYS and even WEEKS relying on work that turns out to be **a mountain of convincing-looking bullshit**.
 
 So, now you've got another problem.
 
