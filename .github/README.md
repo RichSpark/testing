@@ -4,9 +4,9 @@
 
 # RichOS: The Operating System for the AI-Enabled CEO
 
-## Helping *non-technical CEOs*<sup>*</sup> avoid falling behind & [avoid getting screwed](#did-i-actually-agree-to-that)
-
 ### RichOS gives you [Rich](#meet-rich-hand). An AI executive who runs a team of *specialized AI workers* for you.
+
+## Helping *non-technical CEOs*<sup>*</sup> avoid falling behind & [avoid getting screwed](#did-i-actually-agree-to-that)
 
 You **don't need** to understand AI agents, prompting, workflows or any of the technical stuff behind them.
 
