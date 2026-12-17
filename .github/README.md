@@ -458,6 +458,10 @@ Life is so much easier and more fun with RichBrief and RichOS on your side.
 
 ![RichBrief settings screen 1: On this screen the user can can select between 3 different options to answer the question 'How should Rich handle your meetings?' The 'Proactive' option is pre-selected and automatically in use. Other available options are 'Quietly proactive' and 'On demand'. The most feature-rich Proactive option offers all of the following features: Automatically organize meetings, Search meeting history, Answer questions across hundreds of meetings, Prepare for upcoming meetings automatically, Have previous decisions and outstanding commitments ready before a call, Warn immediately if recording fails, Notify you of unintentionally missed recordings, Give a daily briefing when something deserves attention, Flag conflicting decisions proactively.](images/RichBrief-settings-screen1.png)
 
+![RichBrief settings screen 2: On this screen the user can answer the question 'Which calendar should Rich use?' The available options are Google Calendar, Microsoft Outlook Calendar and Apple Calendar.](images/RichBrief-settings-screen2.png)
+
+![RichBrief settings screen 3: On this screen (shown after the user selects a calendar) the user can answer the question 'What can Rich do with your calendar?' The available options are Read Only as well as Read And Manage Events. With the latter option, Rich prepares for your calls. And he can also create, move, edit or cancel events on your primary calendar. He asks you to approve each change first.](images/RichBrief-settings-screen3.png)
+
 ## RichPass
 
 ![RichPass: Safer Than Any Password Manager.](images/richpass-headline-banner@2x.png)
