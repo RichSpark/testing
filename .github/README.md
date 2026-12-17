@@ -454,6 +454,10 @@ All you had to do is... click-click. **While you're on the call.**
 
 Life is so much easier and more fun with RichBrief and RichOS on your side.
 
+### RichBrief settings
+
+![RichBrief settings screen 1: On this screen the user can can select between 3 different options to answer the question 'How should Rich handle your meetings?' The 'Proactive' option is pre-selected and automatically in use. Other available options are 'Quietly proactive' and 'On demand'. The most feature-rich Proactive option offers all of the following features: Automatically organize meetings, Search meeting history, Answer questions across hundreds of meetings, Prepare for upcoming meetings automatically, Have previous decisions and outstanding commitments ready before a call, Warn immediately if recording fails, Notify you of unintentionally missed recordings, Give a daily briefing when something deserves attention, Flag conflicting decisions proactively.](images/RichBrief-settings-screen1.png)
+
 ## RichPass
 
 ![RichPass: Safer Than Any Password Manager.](images/richpass-headline-banner@2x.png)
