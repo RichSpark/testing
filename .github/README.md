@@ -188,7 +188,7 @@ TODO: add video demo here
 
 Would you want to make your life easier and more fun?
 
-TODO: add animation here
+![RichDesktop: On a Mac desktop, three small windows are swept into one working view with RichDesktop, resized together, sent back, then snapped and resized into a tidy block.](images/richdesktop@2x.webp)
 
 In the last 20 years, neither Apple nor Microsoft have done anything to improve your experience on a computer desktop in any substantial way. But that changes now. Because RichDesktop takes your desktop experience to the NEXT LEVEL.👆
 
