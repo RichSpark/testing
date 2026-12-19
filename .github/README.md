@@ -516,6 +516,27 @@ And the people building/maintaining RichOS are using it daily. RichDoctor automa
 
 ---
 
+## RichExport GPT Exporter
+
+![RichExport GPT Exporter: Every ChatGPT Chat, Finally Searchable and Saved.](images/richexport-headline-banner@2x.png)
+
+If you've ever tried to find anything in your ChatGPT chats, you know:
+
+### The search on the ChatGPT website or app is *PAINFULLY USELESS!*
+
+Plus, you should keep all your ChatGPT chats ***saved/backed up as plain-text files*** on your computer.
+
+RichExport is a Chrome browser extension that gives you the power get any or all of your ChatGPT chats out of their "cloud" and onto your computer.
+
+The RichExport extension is better and smarter than most Chrome browser extensions that try to do a similar job. Because RichExport does the job in the *best way possible*.
+
+RichExport gets you plain-text Markdown (`.md`) files optimized for Obsidian and RichOS. And when combined with [RichFinder's lightning-fast semantic search](#richfinder) you'll quickly realize that you have the winning combination.
+
+NOTE:  
+Exporting a large number of chats is **not trivial**. Because even with a paid ChatGPT subscription OpenAI heavily restricts the number of chats you can get per hour (after saving the first ~200). So, exporting 1,000+ ChatGPT chats **can take over a day!** But because RichExport is smart, the subsequent exports will be fast.
+
+---
+
 ## License
 
 RichOS-authored software is licensed under [AGPL-3.0-only](../LICENSE). See the
