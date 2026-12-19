@@ -533,7 +533,7 @@ The RichExport extension is better and smarter than most Chrome browser extensio
 RichExport gets you plain-text Markdown (`.md`) files optimized for Obsidian and RichOS. And when combined with [RichFinder's lightning-fast semantic search](#richfinder) you'll quickly realize that you have the winning combination.
 
 NOTE:  
-Exporting a large number of chats is **not trivial**. Because even with a paid ChatGPT subscription OpenAI heavily restricts the number of chats you can get per hour (after saving the first ~200). So, exporting 1,000+ ChatGPT chats **can take over a day!** But because RichExport is smart, the subsequent exports will be fast.
+Exporting a large number of chats is **not trivial**. Because even with a paid ChatGPT subscription OpenAI heavily restricts the number of chats you can get per hour (after saving the first ~200). So, exporting 1,000+ ChatGPT chats ***can take over a day!*** But because RichExport is smart, the subsequent exports will be fast.
 
 ---
 
