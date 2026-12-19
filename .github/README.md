@@ -528,7 +528,7 @@ Plus, you should keep all your ChatGPT chats ***saved/backed up as plain-text fi
 
 [RichExport is an open-source Chrome browser extension](https://github.com/RichSpark/RichExport-GPT-Exporter) that gives you the power get any or all of your ChatGPT chats out of their "cloud" and onto your computer.
 
-The RichExport extension is better and smarter than most Chrome browser extensions that try to do a similar job. Because RichExport does the job in the *best way possible*.
+The RichExport extension is better and smarter than most Chrome browser extensions that try to do a similar job. Because RichExport does the job in the *best way possible*. And it gives you your chats in the most user-friendly format because...
 
 RichExport gets you plain-text Markdown (`.md`) files optimized for Obsidian and RichOS. And when combined with [RichFinder's lightning-fast semantic search](#richfinder) you'll quickly realize that you have the winning combination.
 
