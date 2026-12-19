@@ -526,7 +526,7 @@ If you've ever tried to find anything in your ChatGPT chats, you know:
 
 Plus, you should keep all your ChatGPT chats ***saved/backed up as plain-text files*** on your computer.
 
-[RichExport is a Chrome browser extension](https://github.com/RichSpark/RichExport-GPT-Exporter) that gives you the power get any or all of your ChatGPT chats out of their "cloud" and onto your computer.
+[RichExport is an open-source Chrome browser extension](https://github.com/RichSpark/RichExport-GPT-Exporter) that gives you the power get any or all of your ChatGPT chats out of their "cloud" and onto your computer.
 
 The RichExport extension is better and smarter than most Chrome browser extensions that try to do a similar job. Because RichExport does the job in the *best way possible*.
 
