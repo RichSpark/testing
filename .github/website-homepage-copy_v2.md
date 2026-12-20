@@ -95,7 +95,7 @@ That's where most of those 100 days with 12+ hours of daily supervision and 4,00
 
 That's when this software system finally started doing something you want: 
 
-### Getting AI to do valuable work *WITHOUT BABYSITTING* from you!
+### Getting AI to do valuable work *WITHOUT BABYSITTING from you!*
 
 The name of this new, free and open-source software?
 
