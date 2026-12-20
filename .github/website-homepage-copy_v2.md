@@ -92,7 +92,7 @@ And more importantly:
 Solving that problem consumed most of those 100 days, 1,200+ hours of supervision and 4,000+ curse words. After developing and fine-tuning 4 unique subsystems, something remarkable happened. Alex's SwearMeter started recording a sharp drop in curse words.
 
 [SwearMeter screenshot]  
-*Actual SwearMeter you can turn on in settings. It counts all of your swear words inside your Claude and Codex prompt history saved on your computer.*
+*Actual SwearMeter you can turn on in settings.*
 
 That's when this software system finally started doing something you want: 
 
