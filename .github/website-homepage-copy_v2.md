@@ -89,9 +89,15 @@ And more importantly:
 
 ### How do you do that *automatically*?
 
-That's where most of those 100 days with 12+ hours of daily supervision and 4,000+ curse words went into. Long story short: After developing and fine-tuning 4 unique sub-systems Alex's SwearMeter registered a sharp drop in curse words. That's when things finally started working ***better*** than in any other AI software.
+That's where most of those 100 days with 12+ hours of daily supervision and 4,000+ curse words went into. After developing and fine-tuning 4 unique subsystems, something remarkable happened. Alex's SwearMeter started recording a sharp drop in curse words.
 
-The name of this new open-source software Alex built: 
+[SwearMeter screenshot]
+
+That's when this software system finally started doing something you want: 
+
+### Getting AI to do valuable work *WITHOUT BABYSITTING* from you!
+
+The name of this new, free and open-source software?
 
 ### RichOS
 
