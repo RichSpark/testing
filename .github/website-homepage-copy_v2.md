@@ -71,7 +71,7 @@ And the entire system is still far from perfect. But after 100 days, 4,000+ 🤬
 
 ### This system is called RichOS and it automatically kicks your AI when it makes a mistake.
 
-The inconvenient truth is that ***in long-running tasks*** your AI **will** make mistakes about 40-60% of the time. 
+The inconvenient truth is that ***in long-running tasks*** your AI **will** make mistakes about 30-50% of the time. 
 
 However, IF you kick it, the AI will *autocorrect*. 
 
