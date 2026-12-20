@@ -128,13 +128,35 @@ And...
 
 ## Rich Hand is your personal AI Chief of Staff & Business Operations Lead.
 
-...
+And here's something interesting about Rich:
 
+### Rich NEVER does the actual work himself.
 
+Just like a good CEO doesn't personally do every job in the company, Rich doesn't try to do everything himself.
 
+Instead, he manages a team of specialized AI workers who do the actual work.
 
+When you tell Rich what you want done, he figures out what needs to happen.
 
+He breaks the job down into manageable tasks.
 
+Assigns those tasks to the right AI workers.
+
+Checks their work.
+
+Gets mistakes corrected.
+
+And comes back to you with the results.
+
+**Without YOU having to manage any of those AI workers.**
+
+And if something genuinely needs your judgment or approval?
+
+Rich asks YOU.
+
+Otherwise, he keeps things moving.
+
+### YOU make the CEO-level decisions. Rich manages the AI workers.
 
 That's it.
 
@@ -144,5 +166,5 @@ You don't even need to type.
 
 Because after installing RichOS on your Mac, you can just press a button and talk to Rich like you would to a human. And the iPhone app (currently pending App Store approval) allows you to talk to Rich on your phone.
 
-Just tell Rich what you want done. And he'll take it from there.
+**Just tell Rich what you want done. And he'll take it from there.**
 
