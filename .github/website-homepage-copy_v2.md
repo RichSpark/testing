@@ -83,7 +83,7 @@ Even though sometimes you have to kick it *up to 5 or 6 times in a row* until it
 
 But... The big question now is: 
 
-### How do you kick the AI "the right way"? 
+### How do you kick the AI *"the right way"*? 
 
 And more importantly: 
 
