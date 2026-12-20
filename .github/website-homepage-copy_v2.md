@@ -176,3 +176,9 @@ And soon, you'll be able to talk to Rich from your iPhone, too. The companion ap
 
 Here are just 3 out of thousands possible examples:
 
+
+
+
+
+
+
