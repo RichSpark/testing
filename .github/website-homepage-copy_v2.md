@@ -69,7 +69,7 @@ It was a HARD and PAINFUL process.
 
 And the entire system is still far from perfect. But after 100 days, 4,000+ 🤬curse words🤬 and 1,200+ hours of painstaking human supervision Alex Booster (the creator of this system) has finally built a remarkably reliable system. 
 
-### This system is called RichOS and it automatically kicks your AI when it makes a mistake
+### This system is called RichOS and it automatically kicks your AI when it makes a mistake.
 
 The inconvenient truth is that ***in long-running tasks*** your AI ***will*** make mistakes about 40-60% of the time. 
 
