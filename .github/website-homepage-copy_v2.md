@@ -26,7 +26,7 @@ AI doesn't just make mistakes.
 
 **In long-running tasks...** 
 
-### AI makes mistakes ON TOP of mistakes. And then confidently tell you the job is done.
+### AI makes mistakes ON TOP of mistakes. And then confidently tells you the job is done.
 
 And the worst part?
 
