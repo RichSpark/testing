@@ -73,7 +73,7 @@ And the entire system is still far from perfect. But after 100 days, 4,000+ 🤬
 
 The inconvenient truth is that ***in long-running tasks*** your AI **will** make mistakes about 40-60% of the time. 
 
-However, it will *autocorrect* those mistakes IF you kick it. 
+However, IF you kick it, the AI will *autocorrect*. 
 
 And sometimes you have to kick the AI up to 5 or 6 times in a row until it finally corrects everything.
 
