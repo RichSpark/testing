@@ -55,8 +55,6 @@ Wasn't it supposed to take work OFF your plate?
 **So why the hell do YOU have to manage *it*?**
 
 
----
-
 That's where things get interesting because...
 
 ### After painstakingly supervising AI for 12+ hours/day, 100 days in a row... 
