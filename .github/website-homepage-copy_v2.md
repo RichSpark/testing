@@ -87,7 +87,7 @@ But... The big question now is:
 
 And more importantly: 
 
-### How can you that *automatically*?
+### How do you do that *automatically*?
 
 That's where most of those 100 days (with 12+ hours of daily supervision and 4,000+ curse words) went into. Long story short: After developing and fine-tuning 4 unique sub-systems Alex's SwearMeter registered a sharp drop in curse words. That's when things finally started working ***better*** than in any other AI software.
 
