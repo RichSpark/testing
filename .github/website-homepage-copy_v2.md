@@ -75,7 +75,7 @@ But after 100 days, 4,000+ 🤬curse words🤬 and 1,200+ hours of painstakingly
 
 In the first 2 months of Alex's 100-day project, AI was **making mistakes 30-50% of the time** in certain critical parts of long-running work. That kept happening despite crystal-clear and precise communication from Alex and despite setting a series of strict rules. 
 
-### In his 12+ hours of daily supervision of the industry-leading AI (Claude) Alex kept witnessing how frequently the AI was DIRECTLY VIOLATING the rules.
+### In his 12+ hours of daily supervision of the industry-leading AI (Claude) Alex kept witnessing how frequently the AI was *DIRECTLY VIOLATING* the rules.
 
 The key discovery was that when kicked the right way, the AI **WILL autocorrect**.
 
