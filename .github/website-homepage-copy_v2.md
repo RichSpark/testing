@@ -52,7 +52,7 @@ Wasn't AI supposed to **buy back your time**?
 
 Wasn't it supposed to take work OFF your plate?
 
-**So why the hell do YOU have to manage IT?**
+**So why the hell do YOU have to manage *it*?**
 
 
 ---
