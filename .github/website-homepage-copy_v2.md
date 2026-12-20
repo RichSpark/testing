@@ -61,7 +61,7 @@ That's where things get interesting because...
 
 ### After painstakingly supervising AI (Claude Code) for 12+ hours/day for 100 days in a row... 
 
-### ...something NEW has emerged: 
+**...something NEW has emerged:** 
 
 ## An AI that's babysitting ITSELF!
 
