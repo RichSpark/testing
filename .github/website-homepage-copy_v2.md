@@ -174,7 +174,7 @@ And soon, you'll be able to talk to Rich from your iPhone, too. The companion ap
 
 ### So, what can Rich actually DO for you?
 
-Here are just 3 out of thousands possible examples:
+Here are just 3 out of thousands of possible examples:
 
 
 
