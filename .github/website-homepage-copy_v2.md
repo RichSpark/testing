@@ -87,7 +87,11 @@ And more importantly:
 
 ### How do you do that *automatically*?
 
-Solving that problem consumed most of those 100 days, 1,200+ hours of supervision and 4,000+ curse words. After developing and fine-tuning 4 unique subsystems, something remarkable happened. Alex's SwearMeter started recording a sharp drop in curse words.
+Solving that problem consumed most of those 100 days, 1,200+ hours of supervision and 4,000+ curse words. 
+
+After developing and fine-tuning 4 unique subsystems, something remarkable happened. 
+
+Alex's SwearMeter started recording a sharp drop in curse words.
 
 [SwearMeter screenshot]  
 *Actual SwearMeter you can turn on in settings.*
