@@ -59,27 +59,37 @@ Wasn't it supposed to take work OFF your plate?
 
 That's where things get interesting because...
 
-### After painstakingly supervising AI (Claude Code) for 12+ hours/day for 100 days in a row... 
+### After painstakingly supervising AI for 12+ hours/day, 100 days in a row... 
 
 **...something NEW has emerged:** 
 
 ## An AI that's babysitting ITSELF!
 
-It was a HARD and PAINFUL process. 
+Getting there was a HARD and PAINFUL process. 
 
-And the entire system is still far from perfect. But after 100 days, 4,000+ 🤬curse words🤬 and 1,200+ hours of painstaking human supervision Alex Booster (the creator of this system) has finally built a remarkably reliable system. 
+And the entire system is still *far from perfect*. 
 
-### This system is called RichOS and it automatically kicks your AI when it makes a mistake.
+But after 100 days, 4,000+ 🤬curse words🤬 and 1,200+ hours of painstakingly supervising Claude (the AI) Alex Booster has finally built a remarkably reliable system. 
 
-The inconvenient truth is that ***in long-running tasks*** your AI **will** make mistakes about 30-50% of the time. 
+### This system automatically kicks the AI when it makes a mistake.
 
-However, when kicked, it will *autocorrect*. 
+In the first 2 months of Alex's 100-day project, AI was **making mistakes 30-50% of the time** in certain critical parts of long-running work. That kept happening despite crystal-clear and precise communication from Alex and despite setting a series of strict rules. 
 
-And sometimes you have to kick the AI up to 5 or 6 times in a row until it finally corrects everything.
+### In his 12+ hours of daily supervision of the industry-leading AI (Claude) Alex kept witnessing how frequently the AI was ☢️DIRECTLY VIOLATING☢️ the rules.
 
-But... 
+The key discovery was that when kicked the right way, the AI **WILL autocorrect**.
 
-As you can imagine, kicking the AI *automatically* (whenever it makes a mistake) is tricky!
+Even though sometimes you have to kick it *up to 5 or 6 times in a row* until it corrects everything.
 
+But... The big question now is: 
 
+### How do you kick the AI "the right way"? 
+
+And more importantly: 
+
+### How can you that *automatically*?
+
+That's where most of those 100 days (with 12+ hours of daily supervision and 4,000+ curse words) went into. Long story short: After developing and fine-tuning 4 unique sub-systems Alex's SwearMeter registered a sharp drop in curse words. That's when things finally started working ***better*** than in any other AI software.
+
+...
 
