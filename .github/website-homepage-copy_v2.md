@@ -132,3 +132,17 @@ And...
 
 
 
+
+
+
+
+That's it.
+
+All the complexity is deliberately kept under the hood. 
+
+You don't even need to type. 
+
+Because after installing RichOS on your Mac, you can just press a button and talk to Rich like you would to a human. And the iPhone app (currently pending App Store approval) allows you to talk to Rich on your phone.
+
+Just tell Rich what you want done. And he'll take it from there.
+
