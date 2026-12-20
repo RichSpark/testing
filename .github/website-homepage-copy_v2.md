@@ -57,14 +57,9 @@ Wasn't it supposed to take work OFF your plate?
 
 ---
 
-
-
-
-And that's where things get interesting...
-
----
+That's where things get interesting because...
 
 ### After painstakingly supervising AI (Claude Code) for 12+ hours/day for 100 days in a row... 
 
-### ...something NEW has emerged that nobody has ever seen
+### ...something NEW has emerged
 
