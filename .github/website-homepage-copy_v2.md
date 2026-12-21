@@ -194,7 +194,29 @@ All you need to do is... click-click. **While you're on the call.**
 
 ### "Did I actually agree to THAT?"
 
+You're in a video call. Someone says you agreed to exclusivity.
 
+But you're not sure.
+
+So, you just ask Rich privately to fact-check it for you.
+
+Rich comes back with an answer and sure enough:
+
+**You DIDN'T agree to blanket exclusivity.**
+
+You made it conditional on **10,000 units a year**. Not before.
+
+And here's the beautiful part...
+
+Rich can show you the EXACT words you used during the November 24 pricing call.
+
+He can even play the recording of that part of the conversation.
+
+**Because it's hard to argue with THAT.**
+
+All you need to do is... click-click. **While you're on the call.**
+
+[animation]
 
 
 
