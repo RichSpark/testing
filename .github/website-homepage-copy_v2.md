@@ -174,7 +174,19 @@ And soon, you'll be able to talk to Rich from your iPhone, too. The companion ap
 
 ### So, what can Rich actually DO for you?
 
-Here are just 3 out of thousands of possible examples:
+Here are just 5 out of thousands of possible examples:
+
+## 1. Avoid an embarrassing mistake in front of 4,180 customers.
+
+### Auto-change the date on the fly.
+
+You're in a video meeting. The launch date moves from March 3 to April 14.
+
+And because Rich is keeping track of what's happening, he instantly knows that one email (scheduled for tomorrow to **4,180 customers**) still promises the WRONG date.
+
+So, he shows you the 3 changes you need and applies them when you say so.
+
+All you need to do is... click-click. **While you're on the call.**
 
 
 
