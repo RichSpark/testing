@@ -188,6 +188,12 @@ So, he shows you the 3 changes you need and applies them when you say so.
 
 All you need to do is... click-click. **While you're on the call.**
 
+[animation]
+
+## 2. Avoid getting screwed in a business deal.
+
+### "Did I actually agree to THAT?"
+
 
 
 
